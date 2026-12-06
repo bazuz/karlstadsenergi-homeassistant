@@ -38,6 +38,23 @@ A Home Assistant integration for [Karlstads Energi](https://www.karlstadsenergi.
 
 ---
 
+## Where to look
+
+| I want to… | Read |
+|---|---|
+| install it | [Installation](#installation) |
+| choose how to log in | [Authentication methods](#authentication-methods) |
+| stop the BankID re-scan every ~15 minutes | [Customer number & password](#customer-number--password-recommended) |
+| change the update interval or history depth | [Options](#options) |
+| know which sensors and calendars it creates | [Entities](docs/user/entities.md) |
+| build a dashboard | [Dashboard examples](docs/user/dashboard-examples.md) |
+| refresh data by hand, or use spot prices in automations | [Advanced usage](docs/user/advanced.md) |
+| set up the Energy Dashboard | [Electricity consumption and Energy Dashboard](#electricity-consumption-and-energy-dashboard) |
+| fix something that doesn't work | [When something doesn't work](#when-something-doesnt-work) |
+| understand the code or contribute | [Development documentation](docs/DEVELOPMENT.md) |
+
+---
+
 ## Installation
 
 ### Marketplace (recommended, Home Assistant 2026.11+)
@@ -143,9 +160,21 @@ See **[Advanced usage](docs/user/advanced.md)** for service calls, manual data r
 
 ---
 
-## Troubleshooting
+## When something doesn't work
 
-See the **[Troubleshooting guide](docs/user/troubleshooting.md)** for solutions to common issues (sensors unavailable, missing data, authentication problems, Energy Dashboard setup).
+| Symptom | Read |
+|---|---|
+| Sensors show "unavailable" | [Sensors show "unavailable"](docs/user/troubleshooting.md#sensors-show-unavailable) |
+| Values marked `data_stale` and a re-authentication prompt | The session expired: re-authenticate, or switch to customer number & password ([Authentication methods](#authentication-methods)) |
+| Electricity price shows "unknown" | [Electricity price sensor shows "unknown"](docs/user/troubleshooting.md#electricity-price-sensor-shows-unknown) |
+| Consumption missing or days behind | [Data lag](#electricity-consumption-data-lag), [missing or lagging](docs/user/troubleshooting.md#electricity-consumption-data-missing-or-lagging) |
+| Wrong values in the Energy Dashboard | [Energy Dashboard shows incorrect values](docs/user/troubleshooting.md#energy-dashboard-shows-incorrect-consumption-or-cost-values) |
+| BankID login fails | [BankID authentication problems](docs/user/troubleshooting.md#bankid-authentication-problems) |
+| Pickup dates don't update | [Waste pickup dates not updating](docs/user/troubleshooting.md#waste-pickup-dates-not-updating) |
+| Old waste entities show "unavailable" | [Orphaned entity registry entries](#orphaned-entity-registry-entries) |
+| Spot price is stale | [Spot price sensor shows stale data](docs/user/troubleshooting.md#spot-price-sensor-shows-stale-data) |
+
+See the **[Troubleshooting guide](docs/user/troubleshooting.md)** for solutions to common issues (sensors unavailable, missing data, authentication problems, Energy Dashboard setup). Before opening an issue, see [Collecting diagnostic information](docs/user/troubleshooting.md#collecting-diagnostic-information).
 
 ---
 
